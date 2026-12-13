@@ -32,14 +32,14 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--sky);outline-offset
 .wrap{width:min(1150px,100% - 40px);margin:0 auto}
 h1,h2,h3,.logo,.btn,.tag,.when,nav ul a{font-family:var(--head);font-style:italic}
 h1,h2,h3{line-height:1.18}
-
+ 
 /* background: drifting light dust */
 #dust{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
 body::before{content:'';position:fixed;inset:0;z-index:-2;background:
   radial-gradient(ellipse 60% 50% at 85% 8%,rgba(59,130,246,.2),transparent 62%),
   radial-gradient(ellipse 55% 45% at 8% 100%,rgba(14,116,144,.2),transparent 62%),var(--bg)}
 #progress{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--grad);transform-origin:left;transform:scaleX(0);z-index:40}
-
+ 
 /* navigation */
 nav{position:fixed;inset:0 0 auto;z-index:30;background:linear-gradient(180deg,rgba(4,10,24,.97) 40%,rgba(4,10,24,.75))}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;width:min(1400px,100% - 40px)}
@@ -50,7 +50,7 @@ nav ul a{display:block;text-decoration:none;color:var(--muted);padding:5px 15px;
 nav ul a:hover{color:var(--ice)}
 nav ul a.on{color:var(--ice);border-color:var(--sky)}
 #menu{display:none;background:var(--glass);border:1px solid var(--line);color:var(--sky);width:44px;height:44px;border-radius:50%;font-size:1.3rem;cursor:pointer}
-
+ 
 /* hero */
 header{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:110px 0 60px}
 .hero{display:grid;grid-template-columns:1.5fr .5fr;gap:40px;align-items:center}
@@ -74,7 +74,7 @@ h1{font-weight:800;font-size:clamp(3rem,8vw,6.4rem);padding:0 .12em .12em 0;filt
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(142,197,255,.8)}100%{box-shadow:0 0 0 11px rgba(142,197,255,0)}}
 .enter{animation:up .9s both}
 @keyframes up{from{opacity:0;transform:translateY(28px)}}
-
+ 
 /* glowing orbit beside the name */
 .orbit{justify-self:center;width:clamp(150px,19vw,240px);aspect-ratio:1;position:relative;border-radius:50%;display:grid;place-items:center;animation:float 6s ease-in-out infinite alternate}
 .orbit::before{content:'';position:absolute;inset:0;border-radius:50%;background:conic-gradient(#1d4ed8,#8ec5ff,#e3f1ff,#1d4ed8);-webkit-mask:radial-gradient(closest-side,transparent 88%,#000 90%);mask:radial-gradient(closest-side,transparent 88%,#000 90%);animation:spin 9s linear infinite}
@@ -82,7 +82,7 @@ h1{font-weight:800;font-size:clamp(3rem,8vw,6.4rem);padding:0 .12em .12em 0;filt
 .orbit span{font:800 3.2rem var(--head);font-style:italic;color:var(--ice);text-shadow:0 0 30px #3b82f6}
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes float{to{translate:0 -18px}}
-
+ 
 /* moving skill ribbon */
 .ribbon{background:var(--glass);border-block:1px solid var(--line);padding:18px 0;overflow:hidden}
 .track{display:flex;width:max-content;animation:slide 34s linear infinite}
@@ -92,7 +92,7 @@ h1{font-weight:800;font-size:clamp(3rem,8vw,6.4rem);padding:0 .12em .12em 0;filt
 .set{display:flex;gap:12px;padding-right:12px;list-style:none}
 .set li{white-space:nowrap;border:1px solid var(--line);border-radius:99px;padding:5px 20px;font-style:italic;color:var(--ice);background:var(--bg)}
 .track.back li{color:var(--sky)}
-
+ 
 /* sections and cards */
 section{padding:100px 0 0}
 h2{display:inline-block;font-weight:700;font-size:clamp(2.2rem,4.6vw,3.4rem);padding:0 .14em .06em 0}
@@ -124,11 +124,11 @@ h2::after{content:'';display:block;width:72px;height:2px;margin-top:10px;backgro
 .mail{display:inline-block;font:700 clamp(1.15rem,3.4vw,2.2rem) var(--head);font-style:italic;color:var(--ice);text-decoration:none;border-bottom:2px solid var(--sky);word-break:break-word;margin-bottom:30px}
 .mail:hover{text-shadow:0 0 24px var(--sky)}
 footer{width:min(1150px,100% - 40px);margin:0 auto;color:var(--muted);font-style:italic;font-size:.88rem;padding:56px 0 32px}
-
+ 
 .js .reveal{opacity:0;translate:0 34px}
 .reveal{transition:opacity .7s,translate .7s}
 .js .reveal.in{opacity:1;translate:0 0}
-
+ 
 @media(max-width:900px){
   #menu{display:block}
   nav ul{display:none;position:absolute;top:72px;left:14px;right:14px;flex-direction:column;padding:12px;background:rgba(6,15,34,.98);border:1px solid var(--line);border-radius:18px}
@@ -166,7 +166,7 @@ footer{width:min(1150px,100% - 40px);margin:0 auto;color:var(--muted);font-style
     </ul>
   </div>
 </nav>
-
+ 
 <header id="top">
   <div class="wrap hero">
     <div>
@@ -185,18 +185,18 @@ footer{width:min(1150px,100% - 40px);margin:0 auto;color:var(--muted);font-style
     <div class="orbit" aria-hidden="true"><span>TBA</span></div>
   </div>
 </header>
-
+ 
 <div class="ribbon" aria-label="Skills">
   <div class="track"><ul class="set" data-row="0"></ul></div>
   <div class="track back" aria-hidden="true"><ul class="set" data-row="1"></ul></div>
 </div>
-
+ 
 <main class="wrap">
   <section id="about">
     <h2 class="reveal">About me</h2>
     <p class="sub reveal">I'm a Software Engineer from Chittoor, Andhra Pradesh. I enjoy resolving production issues and working with client stakeholders and QA teams through testing and deployment. I'm adaptable, quick to learn and looking for roles in software development, application support or related IT work.</p>
   </section>
-
+ 
   <section id="skills">
     <h2 class="reveal">Skills</h2>
     <p class="sub reveal">What I work with, from the screen to the database.</p>
@@ -207,7 +207,7 @@ footer{width:min(1150px,100% - 40px);margin:0 auto;color:var(--muted);font-style
       <div class="card"><h3>DevOps (hands-on learning) and soft skills</h3><ul class="chips"><li>Azure DevOps</li><li>CI/CD concepts</li><li>Problem solving</li><li>Analytical thinking</li><li>Communication</li><li>Teamwork</li><li>Client coordination</li><li>Adaptability</li></ul></div>
     </div>
   </section>
-
+ 
   <section id="experience">
     <h2 class="reveal">Experience</h2>
     <p class="sub reveal">Where I have worked.</p>
@@ -233,7 +233,7 @@ footer{width:min(1150px,100% - 40px);margin:0 auto;color:var(--muted);font-style
       </article>
     </div>
   </section>
-
+ 
   <section id="projects">
     <h2 class="reveal">Projects</h2>
     <p class="sub reveal">Insurance platforms I have worked on.</p>
@@ -248,7 +248,7 @@ footer{width:min(1150px,100% - 40px);margin:0 auto;color:var(--muted);font-style
         <p>A platform for warranty claims and related business workflows. I analyzed claims and business requirements, contributed to maintenance and defect investigation, and supported SQL data validation with the claims team.</p></article>
     </div>
   </section>
-
+ 
   <section id="education">
     <h2 class="reveal">Education</h2>
     <p class="sub reveal">Languages: Urdu (native), English (fluent), Telugu and Hindi (intermediate), Tamil (basic).</p>
@@ -258,7 +258,7 @@ footer{width:min(1150px,100% - 40px);margin:0 auto;color:var(--muted);font-style
       <div class="card job reveal"><span class="when">2017</span><h3>SSC (Class X)</h3><p>Camford English High School, Chittoor · CGPA 8.2/10</p></div>
     </div>
   </section>
-
+ 
   <section id="contact" class="contact reveal">
     <h2>Open to software development and support roles.</h2>
     <p>I'm available to join immediately. If you're hiring, send me an email.</p>
@@ -270,12 +270,12 @@ footer{width:min(1150px,100% - 40px);margin:0 auto;color:var(--muted);font-style
   </section>
 </main>
 <footer>© 2026 T Bhakar Ali</footer>
-
+ 
 <script>
 document.documentElement.classList.add('js');
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const $$ = s => [...document.querySelectorAll(s)];
-
+ 
 // moving skill ribbon: edit these two lists to change it
 const rows = [
   ['C#','ASP.NET MVC','SQL Server','JavaScript','ReactJS','jQuery','Razor','Kendo UI'],
@@ -287,7 +287,7 @@ $$('.set').forEach(ul => {
   copy.setAttribute('aria-hidden','true');
   ul.after(copy);
 });
-
+ 
 // scroll reveal, one after another
 const reveal = new IntersectionObserver(entries => {
   entries.filter(e => e.isIntersecting).forEach((e,i) => {
@@ -296,7 +296,7 @@ const reveal = new IntersectionObserver(entries => {
   });
 },{threshold:.12});
 $$('.reveal').forEach(el => reveal.observe(el));
-
+ 
 // skills: appear in sequence, then a highlight travels through them
 const chips = $$('#skills .chips li');
 new IntersectionObserver((e,obs) => {
@@ -313,7 +313,7 @@ new IntersectionObserver((e,obs) => {
     },600);
   }, chips.length*90 + 600);
 },{threshold:.1}).observe(document.querySelector('#skills .grid'));
-
+ 
 // drifting dust that moves gently as you scroll down
 const cv = document.getElementById('dust'), g = cv.getContext('2d');
 let W, H, dots = [];
@@ -334,12 +334,12 @@ function paint(t){
 }
 size(); paint(0);
 addEventListener('resize', () => { size(); if(still) paint(0); });
-
+ 
 // phone menu
 const menu = document.getElementById('menu'), list = document.querySelector('nav ul');
 menu.addEventListener('click', () => menu.setAttribute('aria-expanded', list.classList.toggle('open')));
 list.addEventListener('click', () => { list.classList.remove('open'); menu.setAttribute('aria-expanded','false'); });
-
+ 
 // typing effect
 const roles = ['Software Engineer','Application Developer','C# and ASP.NET MVC Developer','Production Support Engineer'];
 const typed = document.getElementById('typed');
@@ -353,7 +353,7 @@ function type(){
   setTimeout(type,wait);
 }
 if(!still) setTimeout(type,2200);
-
+ 
 // progress bar and active menu item
 const links = $$('nav ul a');
 function onScroll(){
